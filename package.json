@@ -1,0 +1,18 @@
+{
+  "name": "yuntu-feishu-team-upload",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "output": "dist",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node --test team.test.js"
+  },
+  "dependencies": {
+    "@lark-base-open/js-sdk": "^0.5.0",
+    "read-excel-file": "5.8.8"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
