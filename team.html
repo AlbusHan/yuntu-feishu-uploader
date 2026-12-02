@@ -2,9 +2,15 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>团队歌曲上传</title>
 <style>
 *{box-sizing:border-box}body{max-width:36rem;margin:0 auto;padding:1.3rem;font:15px/1.6 system-ui,sans-serif;color:#172b28;background:#f8faf9}h1{font-size:1.5rem;margin:0 0 .25rem}p{margin:.3rem 0 1rem}section{background:white;border:1px solid #d6e1dd;border-radius:10px;padding:1rem;margin:1rem 0}label{display:block;margin:.7rem 0 .2rem;font-weight:600}input,select,button{font:inherit;max-width:100%}button,select{padding:.45rem .7rem;border-radius:6px}button{background:#176453;color:white;border:0;cursor:pointer;margin:.25rem .35rem .25rem 0}button:disabled{background:#d9e1de;color:#50605b;cursor:default}output{display:block;white-space:pre-wrap;overflow-wrap:anywhere;margin:.7rem 0}ol{padding-left:1.5rem}select{border:1px solid #bfcdc7;background:white}progress{width:100%;accent-color:#176453}
+.folder-heading{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;margin-bottom:.45rem}
+.folder-heading label{margin:0}
+.download-template{display:inline-block;padding:.25rem .7rem;border:1px solid #176453;border-radius:6px;color:#176453;text-decoration:none}
+.download-template:hover,.download-template:focus-visible{background:#edf5f1}
 [hidden]{display:none!important}</style></head><body><main><h1>团队歌曲上传</h1><p id="target">请在飞书的「原创」「洗歌」或「二创」视图打开。</p>
 <button id="bind">核对当前视图</button>
-<section><label for="folder">交付目录</label><input id="folder" type="file" webkitdirectory multiple disabled>
+<section><div class="folder-heading"><label for="folder">交付目录</label>
+<a class="download-template" href="./云途团队飞书上传模板.zip" download="云途团队飞书上传模板.zip" target="_blank" rel="noopener">下载模板</a></div>
+<input id="folder" type="file" webkitdirectory multiple disabled>
 <label for="sheet">发行 Excel 工作表</label><select id="sheet" disabled><option value="">先选择目录</option></select>
 <output id="preview"></output><ol id="songs"></ol></section>
 <label id="review" hidden><input id="resume" type="checkbox">本批待审歌曲已确认可以上传</label>
